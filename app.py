@@ -327,4 +327,4 @@ elif page == "Water Prediction":
         )
 
 st.sidebar.markdown("---")
-st.sidebar.caption("Water Quality Prediction | AI/ML Internship Project")
+st.sidebar.caption("Water Quality Prediction ")
